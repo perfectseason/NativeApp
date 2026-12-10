@@ -1,9 +1,6 @@
-/**
- * @format
- */
+let firstName = "John";
+let lastName = "Doe";
 
-import { AppRegistry } from 'react-native';
-import App from './App';
-import { name as appName } from './app.json';
+let fullName = `${firstName} ${lastName}`;
 
-AppRegistry.registerComponent(appName, () => App);
+console.log(fullName); // Output: John Doe
