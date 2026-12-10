@@ -1,6 +1,9 @@
-let firstName = "John";
-let lastName = "Doe";
+// import React from 'react';
+// import ReactDOM from 'react-dom';
+// import './index.css';
+// import registerServiceWorker from './registerServiceWorker';
+// import App from './App';
+// import 'bootstrap/dist/css/bootstrap.min.css';
 
-let fullName = `${firstName} ${lastName}`;
-
-console.log(fullName); // Output: John Doe
+// ReactDOM.render(<App />, document.getElementById('root'));
+// registerServiceWorker();
